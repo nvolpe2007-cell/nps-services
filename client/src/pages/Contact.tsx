@@ -82,7 +82,7 @@ export default function Contact() {
                   <Phone className="h-6 w-6 text-white" />
                 </div>
                 <div className="text-left">
-                  <h3 className="font-bold text-xs uppercase tracking-wider text-slate-400 group-hover:text-white/80 mb-1">Call Us</h3>
+                  <h2 className="font-bold text-xs uppercase tracking-wider text-slate-400 group-hover:text-white/80 mb-1">Call Us</h2>
                   <p className="text-white text-xl font-bold">(832) 226-4018</p>
                 </div>
               </div>
@@ -98,7 +98,7 @@ export default function Contact() {
                   <Mail className="h-6 w-6 text-white" />
                 </div>
                 <div className="text-left">
-                  <h3 className="font-bold text-xs uppercase tracking-wider text-slate-400 group-hover:text-white/80 mb-1">Email Us</h3>
+                  <h2 className="font-bold text-xs uppercase tracking-wider text-slate-400 group-hover:text-white/80 mb-1">Email Us</h2>
                   <p className="text-white text-sm md:text-base font-medium">NinoFarias@nandpservices.com</p>
                 </div>
               </div>
@@ -110,7 +110,7 @@ export default function Contact() {
               <div className="flex items-start gap-4">
                 <MapPin className="h-5 w-5 text-red-600 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-xs uppercase tracking-wider text-slate-500 mb-2">Address</h3>
+                  <h2 className="font-bold text-xs uppercase tracking-wider text-slate-500 mb-2">Address</h2>
                   <p className="text-slate-800 font-medium">PO Box 654<br/>League City, TX 77573</p>
                 </div>
               </div>
@@ -120,7 +120,7 @@ export default function Contact() {
               <div className="flex items-start gap-4">
                 <Clock className="h-5 w-5 text-red-600 mt-0.5" />
                 <div>
-                  <h3 className="font-bold text-xs uppercase tracking-wider text-slate-500 mb-2">Business Hours</h3>
+                  <h2 className="font-bold text-xs uppercase tracking-wider text-slate-500 mb-2">Business Hours</h2>
                   <p className="text-slate-800 font-medium">Monday - Friday<br/>8:00 AM - 5:00 PM</p>
                 </div>
               </div>

@@ -257,7 +257,7 @@ function ProjectCard({ project, onOpenLightbox }: { project: typeof projects[0];
       
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white pointer-events-none">
         <span className="text-xs font-bold uppercase tracking-wider text-blue-300 mb-2">{project.category}</span>
-        <h3 className="text-xl font-bold font-heading mb-2">{project.title}</h3>
+        <h2 className="text-xl font-bold font-heading mb-2">{project.title}</h2>
         <p className="text-sm text-slate-200">{project.description}</p>
         {hasMultiple && (
           <span className="text-xs text-slate-300 mt-2">{currentIndex + 1} of {project.images.length} photos</span>
