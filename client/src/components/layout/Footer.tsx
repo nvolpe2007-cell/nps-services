@@ -107,10 +107,9 @@ export function Footer() {
 
         <div className="border-t border-slate-800 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-400">
           <p>&copy; {new Date().getFullYear()} N&P Services. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <Link href="/privacy" className="hover:text-white">Privacy Policy</Link>
-            <Link href="/terms" className="hover:text-white">Terms of Service</Link>
-          </div>
+          {/* Privacy Policy / Terms of Service links removed: no such
+              routes exist in App.tsx, so these 404'd on every page via the
+              SPA catch-all. Re-add once real policy pages are written. */}
         </div>
       </div>
     </footer>
